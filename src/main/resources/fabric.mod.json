@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "cozypixel",
+  "version": "${version}",
+  "name": "Cozy Pixel Mod (Tanne)",
+  "description": "Weiche Animationen fürs Inventar und Menüs, gleitender Hotbar-Rahmen und Schneefall im Cozy-Pixel-Tanne-Design.",
+  "authors": ["Julian"],
+  "environment": "client",
+  "entrypoints": { "client": ["de.cozypixel.mod.CozyPixelClient"] },
+  "depends": { "fabricloader": ">=0.16", "minecraft": "~1.21.11", "fabric-api": "*" }
+}
